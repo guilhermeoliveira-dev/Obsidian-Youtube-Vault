@@ -14,7 +14,7 @@ Para criar o projeto, basta instalar o Obsidian no seu computador e clonar este 
 
 Para criar um projeto de vídeo, basta clicar com o botão direito em _dados_atual_ em _Projects_Dados_ e selecionar  "Criar nova nota com Templater"  ou "Create new note from Templater" caso o seu Obsidian esteja em inglês.
 
-![[botao_templater.png]]
+![Alt text](Docs/botao_templater.png)
 
 Em seguida, será solicitado:
 
@@ -34,23 +34,10 @@ Após isso, basta produzir o vídeo conforme a sua vontade. O campo _status_ ind
 - Publicação
 
 E, por fim, o checkbox _publicado_ indica que o vídeo está postado. O projeto do Projects está configurado para usar estes status, porém é simples adicionar mais status simplesmente mudando as configurações da visualização de Kanban conforme melhor se adeque ao caso de uso particular, e apenas usar estas (alterando o status de cada projeto, já que é apenas um texto).
-## Projects (plugin)
-
-O Projects tem uma função simples: catalogar cada vídeo como se estivesse armazenado em um banco de dados. O plugin foi descontinuado e agora se encontra fora da aba de plugins da comunidade, mas ainda pode ser baixado pelo GitHub e está incluso nesse repositório.
-
-O vault leva em consideração o atributo _status_ presente no [[Template_Video|template de vídeo]] para ordenar a visualização Kanban.
-
-## Templater (plugin)
-
-O Templater tem objetivamente o papel mais complexo nesse repositório, pois ele é quem permite a alta customização do projeto envolvendo o [[Template_Video|template de vídeo]] na hora de criar cada vídeo. 
-
-Dentro deste [[Template_Video|template de vídeo]], há um script feito em JavaScript que pode ser executado ao criar uma nota dentro do diretório ```Projects_dados/dados_atual/``` e ao executar, pergunta qual o nome do vídeo, qual o(s) tipo(s) do vídeo, bem como qual o(s) tópico(s) do vídeo. 
-
-O código em si está um tanto bagunçado, visto que é um projeto de hobby que fiz por fora em uma tarde, com a ajuda de IAs para programar (detesto JavaScript).
 
 ### Personalizar tópicos e tipos de vídeo
 
-Para personalizar os tópicos e os tipos do vídeo, basta alterar a lista referente que está no início do [[Template_Video|template de vídeo]], sendo as linhas iniciando conforme abaixo:
+Para personalizar os tópicos e os tipos do vídeo, basta alterar a lista referente que está no início do [Template_Video.md](Projects_dados/Templates/Template_Video.md), sendo as linhas com as variáveis:
 ``` javascript
 const allTopics = ["Tópico 1", "Tópico 2", "..."]; 
 const allVideoTypes = ["Tipo 1", "Tipo 2", "..."]; 
@@ -58,9 +45,31 @@ const allVideoTypes = ["Tipo 1", "Tipo 2", "..."];
 
 ### Personalizar descrição padrão
 
-A descrição padrão que vem automaticamente em cada vídeo pode ser encontrada no arquivo [[Template_Descricao]]. 
+A descrição padrão que vem automaticamente em cada vídeo pode ser encontrada no arquivo [Template_Video.md](Projects_dados/Templates/Template_Video.md). 
 
 Lembrando que a descrição pode ser alterada posteriormente, é claro. O arquivo serve apenas como base para acelerar o processo.
+
+### Organização do vault
+
+Algumas pastas estão presentes no vault puramente pensando na expansão, como _Videos Antigos_ e _dados_antigo_, que servem para "aliviar o estresse" das pastas principais, pois seria impossível interpretar o quadro Kanban normalmente com o alto número de vídeos antigos já finalizados ou até abandonados. 
+
+Para isso, basta mover os arquivos de _Projects_dados/dados_atual/video-que-quero-mover.md_ para _Projects_dados/dados_antigo/video-que-quero-mover.md_. Também deve fazer o mesmo movendo a pasta _Videos/video-que-quero-mover/_ para _Videos Antigos/video-que-quero-mover/_, garantindo a organização destas pastas.
+
+## Sobre os Plugins
+
+### Projects (plugin)
+
+O Projects tem uma função simples: catalogar cada vídeo como se estivesse armazenado em um banco de dados. O plugin foi descontinuado e agora se encontra fora da aba de plugins da comunidade, mas ainda pode ser baixado pelo GitHub e está incluso nesse repositório.
+
+O vault leva em consideração o atributo _status_ presente no [Template_Video.md](Projects_dados/Templates/Template_Video.md) para ordenar a visualização Kanban.
+
+### Templater (plugin)
+
+O Templater tem objetivamente o papel mais complexo nesse repositório, pois ele é quem permite a alta customização do projeto envolvendo o [Template_Video.md](Projects_dados/Templates/Template_Video.md) na hora de criar cada vídeo. 
+
+Dentro de [Template_Video.md](Projects_dados/Templates/Template_Video.md), há um script feito em JavaScript que pode ser executado ao criar uma nota dentro do diretório _Projects_dados/dados_atual/_ e ao executar, pergunta qual o nome do vídeo, qual o(s) tipo(s) do vídeo, bem como qual o(s) tópico(s) do vídeo. 
+
+O código em si está um tanto bagunçado, visto que é um projeto de hobby que fiz por fora em uma tarde, com a ajuda de IAs para programar (detesto JavaScript).
 
 ## Considerações
 
