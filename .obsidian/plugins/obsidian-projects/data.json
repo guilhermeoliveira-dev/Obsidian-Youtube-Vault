@@ -1,0 +1,139 @@
+{
+  "version": 2,
+  "projects": [
+    {
+      "fieldConfig": {},
+      "defaultName": "",
+      "templates": [
+        "Projects_dados/Template_Video.md"
+      ],
+      "excludedNotes": [],
+      "isDefault": false,
+      "dataSource": {
+        "kind": "folder",
+        "config": {
+          "path": "Projects_dados/dados_atual",
+          "recursive": true
+        }
+      },
+      "newNotesFolder": "",
+      "views": [
+        {
+          "config": {
+            "groupByField": "status",
+            "includeFields": [
+              "data_prevista",
+              "descricao",
+              "tags",
+              "topico"
+            ]
+          },
+          "filter": {
+            "conjunction": "and",
+            "conditions": []
+          },
+          "colors": {
+            "conditions": [
+              {
+                "color": "#4c00ff",
+                "condition": {
+                  "field": "publicado",
+                  "operator": "is-checked",
+                  "enabled": true,
+                  "value": "Finalizado"
+                }
+              },
+              {
+                "color": "#ff1100",
+                "condition": {
+                  "field": "status",
+                  "operator": "is",
+                  "enabled": true,
+                  "value": "Backlog"
+                }
+              },
+              {
+                "color": "#ffa200",
+                "condition": {
+                  "field": "status",
+                  "operator": "is",
+                  "enabled": true,
+                  "value": "Roteirização"
+                }
+              },
+              {
+                "color": "#fbff00",
+                "condition": {
+                  "field": "status",
+                  "operator": "is",
+                  "enabled": true,
+                  "value": "Gravação"
+                }
+              },
+              {
+                "color": "#4dff00",
+                "condition": {
+                  "field": "status",
+                  "operator": "is",
+                  "enabled": true,
+                  "value": "Publicação"
+                }
+              },
+              {
+                "color": "#000000",
+                "condition": {
+                  "field": "name",
+                  "operator": "is-not-empty",
+                  "enabled": true
+                }
+              }
+            ]
+          },
+          "sort": {
+            "criteria": []
+          },
+          "id": "4e63a9c6-7bfa-4222-866d-35ebe9f2c077",
+          "name": "Progresso Kanban",
+          "type": "board"
+        },
+        {
+          "config": {
+            "coverField": "thumbnail",
+            "fitStyle": "contain",
+            "includeFields": [
+              "publicado",
+              "topico"
+            ]
+          },
+          "filter": {
+            "conjunction": "and",
+            "conditions": []
+          },
+          "colors": {
+            "conditions": []
+          },
+          "sort": {
+            "criteria": []
+          },
+          "id": "7b6385b2-c0cf-49cb-8692-15aa0014f639",
+          "name": "Gallery",
+          "type": "gallery"
+        }
+      ],
+      "id": "894b4950-6e7e-4667-8067-055ef77b8b15",
+      "name": "Youtube Videos"
+    }
+  ],
+  "archives": [],
+  "preferences": {
+    "projectSizeLimit": 1000,
+    "frontmatter": {
+      "quoteStrings": "PLAIN"
+    },
+    "locale": {
+      "firstDayOfWeek": "default"
+    },
+    "commands": [],
+    "linkBehavior": "open-editor"
+  }
+}

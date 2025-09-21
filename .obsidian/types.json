@@ -1,0 +1,12 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "data_criacao": "date",
+    "data_prevista": "date",
+    "data_lancamento": "date",
+    "publicado": "checkbox",
+    "data_inicial": "date"
+  }
+}

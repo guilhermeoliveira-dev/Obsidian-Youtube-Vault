@@ -1,0 +1,273 @@
+{
+  "main": {
+    "id": "89aabbfe293b82b1",
+    "type": "split",
+    "children": [
+      {
+        "id": "81b51a74363bd201",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fa197b39d0aff3ba",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "obsidian-projects",
+              "state": {},
+              "pinned": true,
+              "icon": "projects-icon",
+              "title": "Projects"
+            }
+          },
+          {
+            "id": "5ff113cec0ad4c91",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projects_dados/Templates/Template_Video.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Template_Video"
+            }
+          },
+          {
+            "id": "e981e5662b52d318",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "01cf9911dbb3bb6d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projects_dados/dados_atual/Por que eu detesto Devil May Cry (NETFLIX).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Por que eu detesto Devil May Cry (NETFLIX)"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a31c3950877694fb",
+    "type": "split",
+    "children": [
+      {
+        "id": "b42e1d5a134e56b2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c214a36faa7baa4c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "daa9c8680bb08162",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3a598f4e9f68e5ed",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 251.5110321044922
+  },
+  "right": {
+    "id": "0604a2e0537a5449",
+    "type": "split",
+    "children": [
+      {
+        "id": "ad8b84ca466159e6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cae414c0549bc6bc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "1181d350735eddc3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "d440e06b432f3ec1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a9b0ba0dd703f4bb",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "7c7af86e86d49ce3",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 346.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "workspaces:Manage workspace layouts": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-projects:Open projects": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "e981e5662b52d318",
+  "lastOpenFiles": [
+    "Projects_dados/Templates/Template_Video.md",
+    "README.md",
+    "Projects_dados/dados_atual/Por que eu detesto Devil May Cry (NETFLIX).md",
+    "Videos/Por que eu detesto Devil May Cry (NETFLIX)/Pasted image 20250921010258.png",
+    "Docs",
+    "Docs/botao_templater.png",
+    "Projects_dados/dados_atual/deafr.md",
+    "Projects_dados/dados_atual/dasdas.md",
+    "Videos/dasdas/Roteiro - dasdas.md",
+    "Videos/dasdas",
+    "Projects_dados/dados_atual/frea.md",
+    "Videos/frea/Roteiro - frea.md",
+    "Videos/frea",
+    "Videos/deafr/Roteiro - deafr.md",
+    "Videos/deafr",
+    "Projects_dados/dados_atual/fag.md",
+    "Videos/fag/Roteiro - fag.md",
+    "Videos/fag",
+    "Projects_dados/dados_atual/dasf.md",
+    "Projects_dados/dados_atual/dasd.md",
+    "Projects_dados/dados_atual/vava.md",
+    "Videos/dasf/Roteiro - dasf.md",
+    "Videos/dasf",
+    "Videos/vava/Roteiro - vava.md",
+    "Videos/vava",
+    "Videos/dasd/Roteiro - dasd.md",
+    "Videos/dasd",
+    "Projects_dados/dados_atual/h.md",
+    "Videos/h/Roteiro - h.md",
+    "Videos/h",
+    "Projects_dados/dados_atual/g.md",
+    "Projects_dados/dados_atual/e.md",
+    "Videos/e/Roteiro - e.md",
+    "Videos/e",
+    "Projects_dados/dados_atual/e.md",
+    "Videos/g/Roteiro - g.md",
+    "Videos/ew/Roteiro - ew.md"
+  ]
+}
